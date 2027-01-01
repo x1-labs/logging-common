@@ -17,8 +17,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@nestjs/common": "^12.7.3",
-    "@nestjs/core": "^12.7.3",
+    "@nestjs/common": "^12.8.0",
+    "@nestjs/core": "^12.8.0",
     "@types/bun": "^1.4.5",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
@@ -34,6 +34,6 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
